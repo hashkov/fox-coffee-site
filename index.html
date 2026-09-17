@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fox Coffee Shop Bot</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 3rem 1.25rem 5rem;
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  h1 { font-size: 1.75rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2.5rem; }
+  .lead { color: #666; margin-top: 0; }
+  ul { padding-left: 1.2rem; }
+  li { margin: .4rem 0; }
+  footer { margin-top: 3.5rem; font-size: .9rem; color: #666; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+
+<h1>Fox Coffee Shop Bot</h1>
+<p class="lead">Inventory tracking for handmade goods sold on consignment.</p>
+
+<p>
+  Fox Coffee is a coffee shop in Tbilisi, Georgia. Local makers bring handmade
+  items — crocheted toys, ceramics, jewellery — to be sold on its shelf, and the
+  shop pays each maker after their pieces sell. This bot keeps that ledger.
+</p>
+
+<h2>What it does</h2>
+<ul>
+  <li>Accepts a single photo of an incoming batch, detects the individual items
+      in it, drafts a short name for each, and records them as separate rows.</li>
+  <li>Stores one cropped photo per item so staff can recognise a piece later.</li>
+  <li>Marks sales and returns at the counter, grouping identical pieces together.</li>
+  <li>Reports how much each maker sold, the shop's commission, and the amount
+      still owed to them.</li>
+</ul>
+
+<h2>How it uses Google services</h2>
+<p>
+  The ledger itself lives in a Google Sheets spreadsheet owned by the shop.
+  Item photographs are uploaded to a folder in the owner's Google Drive using
+  the <code>drive.file</code> scope, which limits the application to files it
+  created itself. It cannot see or touch anything else in the account.
+</p>
+
+<h2>Who it is for</h2>
+<p>
+  The bot is a private tool for one coffee shop and its staff. It is not a public
+  service and has no sign-up: access is granted by the owner to specific
+  Telegram accounts.
+</p>
+
+<footer>
+  <p><a href="/policy">Privacy policy</a> · <a href="/terms">Terms of service</a></p>
+  <p>Questions: <a href="mailto:hashkov.public@gmail.com">hashkov.public@gmail.com</a></p>
+</footer>
+
+</body>
+</html>

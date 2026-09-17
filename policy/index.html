@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy — Fox Coffee Shop Bot</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 3rem 1.25rem 5rem;
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  h1 { font-size: 1.6rem; }
+  h2 { font-size: 1.1rem; margin-top: 2.25rem; }
+  .updated { color: #666; margin-top: -.5rem; }
+  ul { padding-left: 1.2rem; }
+  li { margin: .4rem 0; }
+  footer { margin-top: 3.5rem; font-size: .9rem; color: #666; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+
+<h1>Privacy policy</h1>
+<p class="updated">Fox Coffee Shop Bot · last updated 17 September 2026</p>
+
+<p>
+  Fox Coffee Shop Bot is a private inventory tool used by a single coffee shop
+  in Tbilisi, Georgia, to track handmade goods taken from local makers on
+  consignment. This policy explains what data it touches and why.
+</p>
+
+<h2>Google user data the app accesses</h2>
+<p>
+  The app requests one Google scope,
+  <code>https://www.googleapis.com/auth/drive.file</code>. This scope grants
+  access only to files the application itself creates. It cannot read, modify
+  or list any other file in the Google account.
+</p>
+<p>
+  Using that access the app creates one folder in the owner's Google Drive and
+  uploads photographs of inventory items into it. It also reads and writes a
+  Google Sheets spreadsheet that the owner has explicitly shared with the
+  application's service account; that spreadsheet holds the inventory ledger.
+</p>
+
+<h2>How the data is used</h2>
+<ul>
+  <li>Item photographs are uploaded so that shop staff can recognise a piece
+      when it sells.</li>
+  <li>Each uploaded photograph is given link-based read access so that the
+      spreadsheet can display it as a thumbnail. Links are unguessable and the
+      files are not listed publicly or indexed.</li>
+  <li>The spreadsheet stores item names, prices, maker names, sale dates and
+      amounts owed to makers.</li>
+</ul>
+
+<h2>How the data is stored and shared</h2>
+<p>
+  All data stays inside the shop owner's own Google account. The app runs on
+  hardware controlled by the owner and keeps no copy of the ledger or the
+  photographs on any other server. Nothing is sold, rented, or shared with
+  third parties, and the data is not used for advertising or to train any
+  machine learning model.
+</p>
+<p>
+  Photographs of incoming batches are sent to the Google Gemini API to detect
+  the individual items in them and suggest names. They are processed for that
+  single request and are not retained by the application afterwards.
+</p>
+
+<h2>Limited use</h2>
+<p>
+  The app's use of information received from Google APIs adheres to the
+  <a href="https://developers.google.com/terms/api-services-user-data-policy">Google
+  API Services User Data Policy</a>, including the Limited Use requirements.
+</p>
+
+<h2>Retention and deletion</h2>
+<p>
+  Data is kept for as long as the shop needs it for accounting. Because every
+  file lives in the owner's own Drive and spreadsheet, the owner can delete any
+  of it at any time, and can revoke the application's access entirely from
+  <a href="https://myaccount.google.com/permissions">Google Account permissions</a>.
+</p>
+
+<h2>Contact</h2>
+<p><a href="mailto:hashkov.public@gmail.com">hashkov.public@gmail.com</a></p>
+
+<footer>
+  <p><a href="/">Home</a> · <a href="/terms">Terms of service</a></p>
+</footer>
+
+</body>
+</html>
